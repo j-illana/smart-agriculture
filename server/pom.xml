@@ -1,0 +1,12 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+    <modelVersion>4.0.0</modelVersion>
+    <parent><groupId>smart_agriculture</groupId><artifactId>smart-agriculture</artifactId><version>1.0.0</version></parent>
+    <artifactId>server</artifactId>
+    <properties><application.mainClass>smart_agriculture.server.ServerApplication</application.mainClass></properties>
+    <dependencies>
+        <dependency><groupId>smart_agriculture</groupId><artifactId>common</artifactId><version>${project.version}</version></dependency>
+        <dependency><groupId>org.postgresql</groupId><artifactId>postgresql</artifactId><version>42.7.10</version></dependency>
+        <dependency><groupId>com.formdev</groupId><artifactId>flatlaf</artifactId><version>3.6.2</version></dependency>
+    </dependencies>
+    <build><plugins><plugin><groupId>org.apache.maven.plugins</groupId><artifactId>maven-shade-plugin</artifactId></plugin></plugins></build>
+</project>

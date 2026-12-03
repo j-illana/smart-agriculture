@@ -1,0 +1,29 @@
+# Archivos generados por Maven
+target/
+
+# Datos generados durante la ejecución
+/data/
+
+# Archivos de bases de datos SQLite
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Archivos de configuración local y credenciales
+.env
+*.local.properties
+
+# Archivos de registro
+*.log
+
+# Archivos de configuración de los IDE
+.idea/
+.vscode/
+
+# Archivos generados por macOS
+.DS_Store
+
+# Archivos generados por Python
+__pycache__/
+*.pyc
