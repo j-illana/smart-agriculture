@@ -1,6 +1,6 @@
 # Smart Agriculture
 
-**Programación Distribuida y Aplicada · Ingeniería en Ciencias de la Computación · BUAP**
+**Programación Distribuida y Aplicada - Ingeniería en Ciencias de la Computación - BUAP**
 
 Sistema distribuido tolerante a fallos para el procesamiento de eventos en agricultura inteligente
 
@@ -10,7 +10,7 @@ Smart Agriculture es una app que simula la generación y el procesamiento de med
 
 El sistema permite comparar distintos mecanismos de entrega ante fallos de comunicación. En su modo más completo, los Gateways conservan mediciones en SQLite, replican eventos a otros nodos mediante una red P2P y reintentan las entregas pendientes. El servidor evita efectos duplicados mediante idempotencia.
 
-El proyecto adapta la propuesta de procesamiento distribuido de eventos en agricultura inteligente a una implementación académica basada en Java y sockets TCP.
+El proyecto adapta la propuesta de procesamiento distribuido de eventos en agricultura inteligente a una implementación basada en Java y sockets TCP.
 
 ## Arquitectura
 
